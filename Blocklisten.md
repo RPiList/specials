@@ -261,7 +261,6 @@ https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Risk/hosts
 https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADomains.txt 
 https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareHosts.txt 
 https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts 
-https://urlhaus.abuse.ch/downloads/hostfile/ 
 https://raw.githubusercontent.com/AmnestyTech/investigations/master/2021-07-18_nso/domains.txt 
 https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/tif.txt 
 ``` 

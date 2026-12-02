@@ -1,8 +1,4 @@
-# Ubisoft Connect war früher als Uplay bekannt.
-
-ubisoftconnect.com
-uplay.com
-ubi.com
-
-# Die Domain (CDN) von welcher die UbisoftConnect Installationsdatei runtergeladen wird.
-ubistatic3-a.akamaihd.net
+||ubi.com^
+||ubisoft.com^
+||ubisoftconnect.com^
+||ubisoft.org^

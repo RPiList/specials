@@ -9,12 +9,6 @@
 # google.com, mailscanner.info, github.com/AdguardTeam, HyperPhish.com, CryptoScamDB 
 # sowie lumendatabase.org.
 
-0.0.0.0 mature-clips.blogspot.be
-0.0.0.0 mature-clips.blogspot.bg
-0.0.0.0 mature-clips.blogspot.ca
-0.0.0.0 mature-clips.blogspot.ch
-0.0.0.0 mature-clips.blogspot.cl
-0.0.0.0 mature-clips.blogspot.co.at
 0.0.0.0 mature-clips.blogspot.co.id
 0.0.0.0 mature-clips.blogspot.co.il
 0.0.0.0 mature-clips.blogspot.co.ke
@@ -95681,7 +95675,6 @@
 0.0.0.0 milford.fifedrum.org
 0.0.0.0 milford.fourburritos.com
 0.0.0.0 milford.fr
-0.0.0.0 milford.framasoft.org
 0.0.0.0 milford.gemsnt.com
 0.0.0.0 milford.geodatafuse.com
 0.0.0.0 milford.global-garage-door-service.com
@@ -1125009,3 +1125002,10 @@
 0.0.0.0 samanthafox5129.blogspot.ba
 0.0.0.0 samanthafox5129.blogspot.be
 0.0.0.0 samanthafox5129.blogspot.bg
+0.0.0.0 samanthafox5129.blogspot.ca
+0.0.0.0 samanthafox5129.blogspot.ch
+0.0.0.0 samanthafox5129.blogspot.cl
+0.0.0.0 samanthafox5129.blogspot.co.at
+0.0.0.0 samanthafox5129.blogspot.co.id
+0.0.0.0 samanthafox5129.blogspot.co.il
+0.0.0.0 samanthafox5129.blogspot.co.ke
